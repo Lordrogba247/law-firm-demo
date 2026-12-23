@@ -67,12 +67,12 @@ export default function SpiralGallery() {
   return (
     <section className="section spiral-section" id="gallery">
       <div className="wrap">
-        <p className="eyebrow eyebrow-light reveal">05 · Spiral Gallery</p>
+        <p className="eyebrow eyebrow-light reveal">Our Offices</p>
         <h2 className="section-title light reveal">
           Inside <em>the firm</em>
         </h2>
         <p className="section-lede light reveal">
-          Scroll to wind the spiral. You can also grab and drag it.
+          A look inside our Lagos headquarters, and the spaces where matters are won.
         </p>
       </div>
 
@@ -89,7 +89,7 @@ export default function SpiralGallery() {
           kick()
         }}
         onPointerUp={() => (drag.current = null)}
-        aria-label="Spiral gallery of firm spaces. Drag to rotate."
+        aria-label="Gallery of firm spaces"
       >
         <div className="spiral-axis" aria-hidden="true" />
         {CARDS.map((name, i) => (

@@ -20,13 +20,13 @@ export default function BeforeAfter() {
   return (
     <section className="section ba-section" id="transformation">
       <div className="wrap">
-        <p className="eyebrow reveal">02 · Before / After</p>
+        <p className="eyebrow reveal">Dispute Resolution</p>
         <h2 className="section-title reveal">
           From dispute <em>to resolution</em>
         </h2>
         <p className="section-lede reveal">
-          Drag the handle. On the left, a matter in chaos. On the right, the
-          same matter after Adeyemi &amp; Hart has structured it.
+          A matter in chaos, and the same matter after Adeyemi &amp; Hart
+          has structured it. That transformation is our work.
         </p>
 
         <div
@@ -40,7 +40,7 @@ export default function BeforeAfter() {
           onPointerMove={(e) => dragging.current && update(e.clientX)}
           onPointerUp={() => (dragging.current = false)}
           role="slider"
-          aria-label="Before and after comparison slider"
+          aria-label="From dispute to resolution"
           aria-valuenow={Math.round(pos)}
           aria-valuemin="0"
           aria-valuemax="100"

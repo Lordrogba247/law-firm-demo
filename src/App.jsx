@@ -80,13 +80,13 @@ function Contact() {
   return (
     <section className="section contact-section" id="contact">
       <div className="wrap contact-inner">
-        <p className="eyebrow reveal">04 · Venom Button</p>
+        <p className="eyebrow reveal">Get in Touch</p>
         <h2 className="section-title reveal">
           Have a matter <em>worth structuring?</em>
         </h2>
         <p className="section-lede reveal">
-          The button below is alive. Hover it — the goo reaches for you.
-          Then click it and tell us about your matter.
+          Tell us about your matter. A partner, not a call centre, will
+          respond within one business day.
         </p>
         <div className="reveal">
           <VenomButton href="mailto:hello@example.com">Book a consultation</VenomButton>
@@ -109,28 +109,28 @@ function Footer() {
             <span className="nav-seal">§</span> Adeyemi <em>&amp;</em> Hart LLP
           </p>
           <p className="footer-note">
-            A fictional firm. This is a design demo built with React and plain
-            CSS — ten animation techniques, zero animation libraries.
+            A full-service business law practice advising companies, banks
+            and founders across Nigeria and beyond.
           </p>
         </div>
         <div>
-          <h4>Animations in this demo</h4>
+          <h4>Practice Areas</h4>
           <ul>
-            <li>01 Exploded view</li>
-            <li>02 Before / after hero</li>
-            <li>03 Liquid distortion</li>
-            <li>04 Venom button</li>
-            <li>05 Spiral gallery</li>
+            <li>Corporate &amp; Commercial</li>
+            <li>Dispute Resolution</li>
+            <li>Energy &amp; Natural Resources</li>
+            <li>Banking &amp; Finance</li>
+            <li>Real Estate</li>
           </ul>
         </div>
         <div>
-          <h4>&nbsp;</h4>
+          <h4>The Firm</h4>
           <ul>
-            <li>06 Particle portrait</li>
-            <li>07 Image accordion</li>
-            <li>08 ASCII animation</li>
-            <li>09 3D parallax</li>
-            <li>10 Dither explosion</li>
+            <li><a href="#about">About the Firm</a></li>
+            <li><a href="#practice">Practice Areas</a></li>
+            <li><a href="#people">Our People</a></li>
+            <li><a href="#gallery">Inside the Firm</a></li>
+            <li><a href="#contact">Get in Touch</a></li>
           </ul>
         </div>
         <div>
@@ -143,7 +143,7 @@ function Footer() {
         </div>
       </div>
       <div className="wrap footer-base">
-        <span>© 2026 Adeyemi &amp; Hart LLP (demo)</span>
+        <span>© 2026 Adeyemi &amp; Hart LLP</span>
         <span>Fiat justitia ruat caelum</span>
       </div>
     </footer>

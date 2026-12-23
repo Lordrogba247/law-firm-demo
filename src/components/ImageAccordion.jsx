@@ -64,12 +64,12 @@ export default function ImageAccordion() {
   return (
     <section className="section" id="practice">
       <div className="wrap">
-        <p className="eyebrow reveal">07 · Image Accordion</p>
+        <p className="eyebrow reveal">Practice Areas</p>
         <h2 className="section-title reveal">
           What <em>we do</em>
         </h2>
         <p className="section-lede reveal">
-          Six core practice areas. Hover, tap or tab through the volumes.
+          Six core practice areas, one standard: commercially minded advice, delivered with precision.
         </p>
 
         <div className="accordion reveal" onMouseLeave={() => setActive(0)}>

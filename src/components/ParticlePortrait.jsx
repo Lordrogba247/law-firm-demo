@@ -256,11 +256,11 @@ export default function ParticlePortrait() {
     <section className="section particle-section" id="about">
       <div className="wrap particle-grid">
         <div className="particle-frame reveal">
-          <canvas ref={canvasRef} aria-label="Particle portrait of Funmi Adeyemi, sampled from her photograph. Move your cursor through it." />
-          <span className="particle-caption">Funmi Adeyemi — Managing Partner, rendered in particles</span>
+          <canvas ref={canvasRef} aria-label="Portrait of Funmi Adeyemi, Managing Partner" />
+          <span className="particle-caption">Funmi Adeyemi — Managing Partner</span>
         </div>
         <div>
-          <p className="eyebrow eyebrow-light reveal">06 · Particle Portrait</p>
+          <p className="eyebrow eyebrow-light reveal">About the Firm</p>
           <h2 className="section-title light reveal">
             The people behind <em>the precedent</em>
           </h2>
@@ -270,11 +270,10 @@ export default function ParticlePortrait() {
             and the founders building what comes next.
           </p>
           <p className="body-copy light reveal">
-            This is our managing partner, sampled from her actual portrait
-            into more than twelve thousand particles, each holding the
-            colour of the pixel it came from. Disturb them with your cursor
-            and watch her pull herself back together. That is, more or
-            less, what we do for clients every day.
+            Our managing partner, Funmi Adeyemi, has led some of the most
+            complex transactions in the Nigerian market. Under pressure,
+            she holds every matter together. That is, more or less, what
+            we do for clients every day.
           </p>
           <ul className="tick-list reveal">
             <li>21 specialised practice areas</li>

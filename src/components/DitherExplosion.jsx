@@ -130,17 +130,16 @@ export default function DitherExplosion() {
   return (
     <section className="section dither-section" id="crest">
       <div className="wrap">
-        <p className="eyebrow eyebrow-light reveal">10 · Dither Explosion</p>
+        <p className="eyebrow eyebrow-light reveal">Our Crest</p>
         <h2 className="section-title light reveal">
-          Our crest, <em>detonated</em>
+          Strength <em>under pressure</em>
         </h2>
         <p className="section-lede light reveal">
-          A halftone dither rendering of the firm crest. Click it. It can
-          take it — it always reassembles.
+          Our crest stands for resilience. However hard a matter is
+          pressed, we hold together and deliver.
         </p>
         <div className="dither-frame reveal">
-          <canvas ref={canvasRef} aria-label="Dithered firm crest. Click to explode it." />
-          <span className="liquid-hint">Click to explode</span>
+          <canvas ref={canvasRef} aria-label="The firm crest" />
         </div>
       </div>
     </section>

@@ -48,16 +48,16 @@ export default function ExplodedView() {
     <section className="section exploded-section" id="process" ref={ref}>
       <div className="wrap exploded-grid">
         <div>
-          <p className="eyebrow reveal">01 · Exploded View</p>
+          <p className="eyebrow reveal">Our Process</p>
           <h2 className="section-title reveal">
-            How a deal <em>comes apart</em>
+            How a deal <em>comes together</em>
           </h2>
           <p className="section-lede reveal">
-            Every transaction is a stack of layers. Scroll to pull ours apart —
-            or take manual control with the slider.
+            Every transaction is built in layers. We manage each one, from
+            mandate to closing, so nothing is left to chance.
           </p>
           <label className="explode-control reveal">
-            <span>Assembled</span>
+            <span>Overview</span>
             <input
               type="range"
               min="0"
@@ -67,13 +67,13 @@ export default function ExplodedView() {
                 setAuto(false)
                 setExplode(e.target.value / 100)
               }}
-              aria-label="Explode the deal structure"
+              aria-label="Explore the layers of a transaction"
             />
-            <span>Exploded</span>
+            <span>Layer by layer</span>
           </label>
           {!auto && (
             <button className="text-btn" onClick={() => setAuto(true)}>
-              ↺ Back to scroll control
+              ↺ Reset view
             </button>
           )}
           <ul className="layer-legend reveal">

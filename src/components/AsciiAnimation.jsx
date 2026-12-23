@@ -88,16 +88,16 @@ export default function AsciiAnimation() {
   return (
     <section className="section ascii-section" id="ascii">
       <div className="wrap">
-        <p className="eyebrow eyebrow-light reveal">08 · ASCII Animation</p>
+        <p className="eyebrow eyebrow-light reveal">Our Mark</p>
         <h2 className="section-title light reveal">
-          The section sign, <em>in plain text</em>
+          The section sign, <em>our mark</em>
         </h2>
         <p className="section-lede light reveal">
-          Four thousand characters, three sine waves, one §. No images were
-          harmed in this section.
+          The section sign is the mark of the law itself. It sits at the
+          heart of everything we advise on, draft and sign.
         </p>
         <div className="ascii-frame reveal">
-          <canvas ref={canvasRef} aria-label="Animated ASCII art of a section sign over waves" />
+          <canvas ref={canvasRef} aria-label="The section sign over waves" />
         </div>
       </div>
     </section>

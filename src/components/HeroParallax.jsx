@@ -91,8 +91,8 @@ export default function HeroParallax() {
           <em>Possibilities</em>
         </h1>
         <p className="hero-sub">
-          A business law practice for companies shaping tomorrow. Move your
-          cursor — this hero is a live 3D parallax scene.
+          A business law practice for companies shaping tomorrow, trusted on
+          the transactions and disputes that define their future.
         </p>
         <div className="hero-ctas">
           <a className="btn btn-gold" href="#practice">Explore our practice</a>

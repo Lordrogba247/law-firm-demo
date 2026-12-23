@@ -39,13 +39,13 @@ export default function LiquidDistortion() {
   return (
     <section className="section liquid-section" id="showcase">
       <div className="wrap">
-        <p className="eyebrow reveal">03 · Liquid Distortion</p>
+        <p className="eyebrow reveal">Our Approach</p>
         <h2 className="section-title reveal">
           Precedent, <em>made fluid</em>
         </h2>
         <p className="section-lede reveal">
-          Hover the artwork. The law is not rigid — neither is this image.
-          An SVG displacement filter melts it in real time.
+          The law is not rigid, and neither are we. We adapt precedent to
+          the realities of modern business.
         </p>
 
         <div
