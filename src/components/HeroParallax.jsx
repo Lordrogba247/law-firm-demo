@@ -43,6 +43,11 @@ export default function HeroParallax() {
 
   return (
     <header className="hero" ref={ref} onMouseMove={onMove} onMouseLeave={onLeave}>
+      {/* deepest layer: real Lagos photography, navy-graded in CSS */}
+      <div className="hero-layer hero-photo" data-depth="photo" aria-hidden="true">
+        <img src="https://images.pexels.com/photos/32656347/pexels-photo-32656347.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="" fetchPriority="high" />
+      </div>
+
       {/* far layer: skyline silhouette */}
       <div className="hero-layer hero-skyline" data-depth="far" aria-hidden="true">
         <svg viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice">

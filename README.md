@@ -65,8 +65,11 @@ src/
 
 Notes:
 
-- No external images — every visual is CSS gradients, inline SVG or
-  canvas, so nothing can break or 404.
+- Real photography (hero, practice accordion, spiral gallery, partner
+  portraits) is loaded from the Pexels CDN — free-to-use Pexels photos,
+  with sources in `public/images/CREDITS.md`. The remaining
+  animation sections (liquid distortion, particle portrait, ASCII, dither,
+  exploded view, before/after) are still pure CSS/SVG/canvas art by design.
 - Canvas animations pause when off-screen (IntersectionObserver) and
   `prefers-reduced-motion` is respected for scroll reveals.
 - Fully responsive: accordion stacks vertically, nav collapses to a
@@ -77,5 +80,6 @@ Notes:
 - Firm name, copy and contact details live in `src/App.jsx` and the
   section components — search for "Adeyemi".
 - Colours and fonts are CSS variables at the top of `src/index.css`.
-- Swap the gradient panels in `ImageAccordion.jsx` / `SpiralGallery.jsx`
-  for real photos by setting `background-image` on the panels.
+- Swap any photo by pointing the `img` / `PHOTOS` entries in
+  `HeroParallax.jsx`, `ImageAccordion.jsx`, `SpiralGallery.jsx` and
+  `People.jsx` at your own image URLs.

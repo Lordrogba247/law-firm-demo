@@ -1,8 +1,8 @@
 const TEAM = [
-  { name: 'Funmi Adeyemi', role: 'Managing Partner', focus: 'Corporate & M&A', initials: 'FA', hue: 222 },
-  { name: 'James Hart', role: 'Senior Partner', focus: 'Energy & Projects', initials: 'JH', hue: 32 },
-  { name: 'Chiamaka Osei', role: 'Partner', focus: 'Dispute Resolution', initials: 'CO', hue: 160 },
-  { name: 'Tunde Bakare', role: 'Partner', focus: 'Banking & Finance', initials: 'TB', hue: 262 },
+  { name: 'Funmi Adeyemi', pos: 'center 12%', img: 'https://images.pexels.com/photos/1554755/pexels-photo-1554755.jpeg?auto=compress&cs=tinysrgb&w=700', role: 'Managing Partner', focus: 'Corporate & M&A', initials: 'FA', hue: 222 },
+  { name: 'James Hart', pos: 'center 10%', img: 'https://images.pexels.com/photos/7841828/pexels-photo-7841828.jpeg?auto=compress&cs=tinysrgb&w=700', role: 'Senior Partner', focus: 'Energy & Projects', initials: 'JH', hue: 32 },
+  { name: 'Chiamaka Osei', pos: '62% 18%', img: 'https://images.pexels.com/photos/8547396/pexels-photo-8547396.jpeg?auto=compress&cs=tinysrgb&w=700', role: 'Partner', focus: 'Dispute Resolution', initials: 'CO', hue: 160 },
+  { name: 'Tunde Bakare', pos: '80% 12%', img: 'https://images.pexels.com/photos/6077859/pexels-photo-6077859.jpeg?auto=compress&cs=tinysrgb&w=700', role: 'Partner', focus: 'Banking & Finance', initials: 'TB', hue: 262 },
 ]
 
 const QUOTES = [
@@ -44,10 +44,16 @@ export default function People() {
                   style={{
                     background: `linear-gradient(150deg, hsl(${p.hue} 55% 36%), hsl(${p.hue} 65% 18%))`,
                   }}
-                  aria-hidden="true"
                 >
-                  <span>{p.initials}</span>
-                  <div className="acc-pattern" />
+                  <span aria-hidden="true">{p.initials}</span>
+                  <img
+                    className="team-photo"
+                    src={p.img}
+                    alt={`Portrait of ${p.name}, ${p.role}`}
+                    loading="lazy"
+                    style={{ objectPosition: p.pos }}
+                  />
+                  <div className="team-shade" aria-hidden="true" />
                 </div>
                 <h3>{p.name}</h3>
                 <p className="team-role">{p.role}</p>

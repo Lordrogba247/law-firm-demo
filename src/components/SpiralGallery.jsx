@@ -12,6 +12,15 @@ const CARDS = [
   'The Atrium', 'Partner Floor', 'Research Lab', 'Rooftop Terrace',
 ]
 const HUES = [222, 32, 160, 262, 45, 340, 200, 18, 140, 280, 210, 55]
+// Real photography per card, loaded from the Pexels CDN (see
+// public/images/CREDITS.md); the hue gradient stays as the
+// loading fallback behind each photo.
+const PHOTOS = [
+  'https://images.pexels.com/photos/22681398/pexels-photo-22681398.jpeg?auto=compress&cs=tinysrgb&w=800', 'https://images.pexels.com/photos/31187374/pexels-photo-31187374.jpeg?auto=compress&cs=tinysrgb&w=800', 'https://images.pexels.com/photos/14493658/pexels-photo-14493658.jpeg?auto=compress&cs=tinysrgb&w=800',
+  'https://images.pexels.com/photos/260887/pexels-photo-260887.jpeg?auto=compress&cs=tinysrgb&w=800', 'https://images.pexels.com/photos/8470836/pexels-photo-8470836.jpeg?auto=compress&cs=tinysrgb&w=800', 'https://images.pexels.com/photos/15900165/pexels-photo-15900165.jpeg?auto=compress&cs=tinysrgb&w=800',
+  'https://images.pexels.com/photos/33079685/pexels-photo-33079685.jpeg?auto=compress&cs=tinysrgb&w=800', 'https://images.pexels.com/photos/8112090/pexels-photo-8112090.jpeg?auto=compress&cs=tinysrgb&w=800', 'https://images.pexels.com/photos/13073718/pexels-photo-13073718.jpeg?auto=compress&cs=tinysrgb&w=800',
+  'https://images.pexels.com/photos/36622171/pexels-photo-36622171.jpeg?auto=compress&cs=tinysrgb&w=800', 'https://images.pexels.com/photos/16689057/pexels-photo-16689057.jpeg?auto=compress&cs=tinysrgb&w=800', 'https://images.pexels.com/photos/35598463/pexels-photo-35598463.jpeg?auto=compress&cs=tinysrgb&w=800',
+]
 
 export default function SpiralGallery() {
   const stageRef = useRef(null)
@@ -93,7 +102,14 @@ export default function SpiralGallery() {
               background: `linear-gradient(155deg, hsl(${HUES[i]} 55% 34%), hsl(${HUES[i]} 65% 16%))`,
             }}
           >
-            <div className="acc-pattern" aria-hidden="true" />
+            <img
+              className="spiral-photo"
+              src={PHOTOS[i]}
+              alt=""
+              loading="lazy"
+              draggable="false"
+            />
+            <div className="spiral-shade" aria-hidden="true" />
             <span className="spiral-num">{String(i + 1).padStart(2, '0')}</span>
             <figcaption>{name}</figcaption>
           </figure>
