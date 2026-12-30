@@ -121,7 +121,6 @@ export default function LiquidDistortion() {
               </text>
             </g>
           </svg>
-          <span className="liquid-hint">Hover to melt</span>
         </div>
       </div>
     </section>
